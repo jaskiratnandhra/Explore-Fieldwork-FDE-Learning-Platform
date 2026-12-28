@@ -1,0 +1,3 @@
+Roadmap resource titles, links and ordering adapted from Forward Deployed Engineer Roadmap, Amit Shekhar / Outcome School, Copyright (C) 2026 Outcome School, Apache License 2.0.
+Original: https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap
+Fieldwork adds original short lessons, scenarios, practical tasks, a UI and progress tracking. Resources remain hosted by their respective authors.
